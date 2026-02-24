@@ -1,0 +1,23 @@
+k: 150
+edge_sim_threshold: 0.70
+leiden_resolution: 0.35
+merge_centroid_threshold: 0.85
+merge_keyphrase_threshold: 0.3
+merge_force_threshold: 0.9
+merge_min_cross_edges: 1
+merge_cross_ratio: 0.01
+promotion_min_size: 8
+topic_floor_k: 0  # overridden by CLI when floor on
+temporal_slicing: false
+temporal_bucket: year
+centrality_filtering: false
+centrality_percentile: 0.8
+event_pattern_mining: true
+event_pattern_min_support: 3
+importance_scoring: true
+importance_min_score: 0.01
+topic_merging: false
+topic_merge_threshold: 0.85
+relation_sparsification: true
+relation_min_weight: 0.1  # stronger pruning
+temporal_drift_analysis: false
